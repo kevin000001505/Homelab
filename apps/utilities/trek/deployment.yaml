@@ -41,7 +41,7 @@ spec:
             sizeLimit: 64Mi
       containers:
         - name: trek
-          image: mauriceboe/trek:5.2.1
+          image: mauriceboe/trek:5.2.2
           imagePullPolicy: IfNotPresent
           ports:
             # TREK listens on 3000 (PORT in the image). This field is only
