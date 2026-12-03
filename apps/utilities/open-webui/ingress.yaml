@@ -9,6 +9,7 @@ metadata:
   annotations:
     traefik.ingress.kubernetes.io/router.entrypoints: websecure
     cert-manager.io/cluster-issuer: letsencrypt-prod
+    traefik.ingress.kubernetes.io/router.middlewares: kube-system-authentik@kubernetescrd
 spec:
   rules:
     - host: open-webui.lan.shiba-toast.com
